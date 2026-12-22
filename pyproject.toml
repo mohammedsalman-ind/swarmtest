@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swarmtest"
+version = "0.1.0"
+description = "A test-writing agent swarm with claim, integration and mutation gates"
+requires-python = ">=3.9"
+dependencies = ["pytest>=7"]
+license = {file = "LICENSE"}
+
+[project.optional-dependencies]
+study = ["pytest-cov>=5"]
+
+[project.scripts]
+swarmtest = "swarmtest.cli:main"
+
+[tool.setuptools]
+packages = ["swarmtest"]
+
+[tool.setuptools.package-data]
+swarmtest = ["demo_fixtures/*.py", "demo_fixtures/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

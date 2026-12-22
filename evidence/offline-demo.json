@@ -1,0 +1,91 @@
+{
+  "fixture": "built-in scripted demo",
+  "workers": 3,
+  "planned": 13,
+  "counts": {
+    "merged": 12,
+    "quarantined": 1
+  },
+  "final_suite_passed": true,
+  "numbers_valid": true,
+  "tickets": [
+    {
+      "key": "toylib.backoff",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "3/4"
+    },
+    {
+      "key": "toylib.chunk",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "2/4"
+    },
+    {
+      "key": "toylib.clamp",
+      "state": "quarantined",
+      "attempts": 2,
+      "mutants": "0/3"
+    },
+    {
+      "key": "toylib.dedupe",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "2/2"
+    },
+    {
+      "key": "toylib.humanize_bytes",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "4/4"
+    },
+    {
+      "key": "toylib.median",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "4/4"
+    },
+    {
+      "key": "toylib.moving_average",
+      "state": "merged",
+      "attempts": 1,
+      "mutants": "4/4"
+    },
+    {
+      "key": "toylib.normalize",
+      "state": "merged",
+      "attempts": 1,
+      "mutants": "0/0"
+    },
+    {
+      "key": "toylib.paginate",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "3/4"
+    },
+    {
+      "key": "toylib.parse_duration",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "3/4"
+    },
+    {
+      "key": "toylib.safe_div",
+      "state": "merged",
+      "attempts": 1,
+      "mutants": "0/3"
+    },
+    {
+      "key": "toylib.slugify",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "3/4"
+    },
+    {
+      "key": "toylib.split_quota",
+      "state": "merged",
+      "attempts": 0,
+      "mutants": "4/4"
+    }
+  ]
+}
