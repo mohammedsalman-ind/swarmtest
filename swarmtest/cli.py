@@ -1,11 +1,12 @@
 """Command line: plan, run, demo."""
 
 from __future__ import annotations
-import os
-import stat
+
 import argparse
 import json
+import os
 import shutil
+import stat
 import subprocess
 import sys
 import tempfile
